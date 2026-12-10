@@ -1,0 +1,84 @@
+{
+  "$schema": "https://crucerlabs.com/schema/v1.json",
+  "kind": "hack",
+  "slug": "enerhack-2025",
+  "title": "EnerHack 2025",
+  "area": "energía · movilidad",
+  "status": "2º lugar",
+  "year": 2025,
+  "tagline": "Propusimos electrificar el transporte de Querétaro con datos de cada ruta. Quedamos en segundo lugar en Educación Superior.",
+  "links": [
+    {
+      "label": "ver el proyecto: QroNova →",
+      "url": "/builds/qronova"
+    },
+    {
+      "label": "ver el mapa ↗",
+      "url": "https://visualizer.qronova.crucerlabs.com"
+    },
+    {
+      "label": "robot /github ↗",
+      "url": "https://github.com/SebasCrucer/qronova-linefollower"
+    }
+  ],
+  "facts": [
+    {
+      "label": "resultado",
+      "value": "2º lugar · Educación Superior"
+    },
+    {
+      "label": "proyecto",
+      "value": "QroNova"
+    },
+    {
+      "label": "equipo",
+      "value": "4 personas"
+    }
+  ],
+  "highlight": {
+    "value": "2º",
+    "label": "EDUCACIÓN SUPERIOR",
+    "note": "EnerHack 2025"
+  },
+  "cover": "qronova-foto-3.webp",
+  "blocks": [
+    {
+      "type": "text",
+      "kicker": "01 // el reto",
+      "title": "Qué presentamos",
+      "body": [
+        "No basta con cambiar el bus: hay que rediseñar la energía. Propusimos buses eléctricos con recarga ultrarrápida y supercapacitores, sustentados con el costo real de cada ruta.",
+        "Llevamos el mapa en vivo y una maqueta: un camión seguidor de línea con ESP32 y recarga solar."
+      ]
+    },
+    {
+      "type": "gallery",
+      "kicker": "02 // fotos",
+      "title": "Galería",
+      "items": [
+        {
+          "src": "qronova-foto-2.webp",
+          "caption": "la propuesta"
+        },
+        {
+          "src": "qronova-foto-3.webp",
+          "caption": "el mapa en vivo durante el pitch"
+        },
+        {
+          "src": "qronova-foto-4.webp",
+          "caption": "el resultado: 4.3 veces más barato"
+        },
+        {
+          "src": "qronova-foto-1.webp",
+          "caption": "el stand"
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "kind": "build",
+      "slug": "qronova"
+    }
+  ]
+}
