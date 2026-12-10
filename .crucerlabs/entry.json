@@ -45,11 +45,12 @@
   "blocks": [
     {
       "type": "text",
-      "kicker": "01 // el reto",
-      "title": "Qué presentamos",
+      "kicker": "01 // contexto",
+      "title": "El reto y la propuesta",
       "body": [
-        "No basta con cambiar el bus: hay que rediseñar la energía. Propusimos buses eléctricos con recarga ultrarrápida y supercapacitores, sustentados con el costo real de cada ruta.",
-        "Llevamos el mapa en vivo y una maqueta: un camión seguidor de línea con ESP32 y recarga solar."
+        "EnerHack es el hackatón de la Agencia de Energía del Estado de Querétaro. La edición 2025 se dedicó a la movilidad sostenible: 22 equipos de prepa y universidad, 15 de ellos de nivel superior, trabajaron 32 horas seguidas en BLOQUE el 5 y 6 de junio. Los finalistas siguieron desarrollando sus proyectos para presentarlos en la final de noviembre.",
+        "Nuestra tesis: no basta con cambiar el bus, hay que rediseñar la energía. Propusimos buses eléctricos con recarga ultrarrápida y supercapacitores, y la sustentamos con el costo de operar cada una de las 213 rutas de Qrobus, extraídas del sitio oficial y puestas en un mapa.",
+        "Al pitch llevamos el mapa en vivo y una maqueta: un camión seguidor de línea con ESP32, sensor QTR-8A, control PID y recarga solar. La estimación final, cerca de $5.18 por kilómetro en eléctrico contra $22.24 en diésel, nos llevó al segundo lugar de Educación Superior en la final de noviembre."
       ]
     },
     {
