@@ -1,13 +1,24 @@
 {
-  "$schema": "https://crucerlabs.com/schema/v1.json",
+  "$schema": "https://crucerlabs.com/schema/v2/entry.json",
   "kind": "hack",
   "slug": "enerhack-2025",
-  "title": "EnerHack 2025",
-  "area": "energía · movilidad",
-  "status": "2º lugar",
-  "year": 2025,
+  "name": "EnerHack 2025",
+  "description": "Propusimos electrificar el transporte de Querétaro con datos de cada ruta. Quedamos en segundo lugar en Educación Superior.",
   "date": "2025-11-27",
-  "tagline": "Propusimos electrificar el transporte de Querétaro con datos de cada ruta. Quedamos en segundo lugar en Educación Superior.",
+  "keywords": [
+    "energía",
+    "movilidad"
+  ],
+  "image": "qronova-foto-3.webp",
+  "badges": [
+    "2º lugar"
+  ],
+  "related": [
+    {
+      "kind": "build",
+      "slug": "qronova"
+    }
+  ],
   "links": [
     {
       "label": "ver el proyecto: QroNova →",
@@ -41,7 +52,6 @@
     "label": "EDUCACIÓN SUPERIOR",
     "note": "EnerHack 2025"
   },
-  "cover": "qronova-foto-3.webp",
   "blocks": [
     {
       "type": "text",
@@ -75,12 +85,6 @@
           "caption": "el stand"
         }
       ]
-    }
-  ],
-  "related": [
-    {
-      "kind": "build",
-      "slug": "qronova"
     }
   ]
 }
