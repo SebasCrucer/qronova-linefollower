@@ -1,0 +1,91 @@
+{
+  "$schema": "https://crucerlabs.com/schema/v2/entry.json",
+  "inLanguage": "en",
+  "kind": "hack",
+  "slug": "enerhack-2025",
+  "name": "EnerHack 2025",
+  "description": "We proposed electrifying Querétaro's public transit with data on every route. We placed second in Higher Education.",
+  "date": "2025-11-27",
+  "keywords": [
+    "energy",
+    "mobility"
+  ],
+  "image": "qronova-foto-3.webp",
+  "badges": [
+    "2nd place"
+  ],
+  "related": [
+    {
+      "kind": "build",
+      "slug": "qronova"
+    }
+  ],
+  "links": [
+    {
+      "label": "see the project: QroNova →",
+      "url": "/builds/qronova"
+    },
+    {
+      "label": "see the map ↗",
+      "url": "https://visualizer.qronova.crucerlabs.com"
+    },
+    {
+      "label": "robot /github ↗",
+      "url": "https://github.com/SebasCrucer/qronova-linefollower"
+    }
+  ],
+  "facts": [
+    {
+      "label": "result",
+      "value": "2nd place · Higher Education"
+    },
+    {
+      "label": "project",
+      "value": "QroNova"
+    },
+    {
+      "label": "team",
+      "value": "4 people"
+    }
+  ],
+  "highlight": {
+    "value": "2nd",
+    "label": "HIGHER EDUCATION",
+    "note": "EnerHack 2025"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "kicker": "01 // context",
+      "title": "The challenge and the proposal",
+      "body": [
+        "EnerHack is the hackathon of the Querétaro State Energy Agency. The 2025 edition was about sustainable mobility: 22 high school and university teams, 15 of them from higher education, worked 32 hours straight at BLOQUE on June 5 and 6. The finalists kept developing their projects to present them at the final in November.",
+        "Our thesis: swapping the bus isn't enough, the energy has to be redesigned. We proposed electric buses with ultra-fast charging and supercapacitors, and backed it with the cost of running each of the 213 Qrobus routes, scraped from the official site and put on a map.",
+        "At the pitch we showed the live map and a scale model: a line-following bus with an ESP32, a QTR-8A sensor, PID control and solar charging. The final estimate, about $5.18 per kilometer on electric against $22.24 on diesel, took us to second place in Higher Education at the November final."
+      ]
+    },
+    {
+      "type": "gallery",
+      "kicker": "02 // photos",
+      "title": "Gallery",
+      "items": [
+        {
+          "src": "qronova-foto-2.webp",
+          "caption": "the proposal"
+        },
+        {
+          "src": "qronova-foto-3.webp",
+          "caption": "the live map during the pitch"
+        },
+        {
+          "src": "qronova-foto-4.webp",
+          "caption": "the result: 4.3 times cheaper"
+        },
+        {
+          "src": "qronova-foto-1.webp",
+          "caption": "the booth"
+        }
+      ]
+    }
+  ]
+}
